@@ -1,0 +1,14 @@
+C:\Users\EDKresnov21\RiderProjects\DictionaryTaskOne\DictionaryTaskOne\bin\Debug\net9.0\DictionaryTaskOne.exe
+C:\Users\EDKresnov21\RiderProjects\DictionaryTaskOne\DictionaryTaskOne\bin\Debug\net9.0\DictionaryTaskOne.deps.json
+C:\Users\EDKresnov21\RiderProjects\DictionaryTaskOne\DictionaryTaskOne\bin\Debug\net9.0\DictionaryTaskOne.runtimeconfig.json
+C:\Users\EDKresnov21\RiderProjects\DictionaryTaskOne\DictionaryTaskOne\bin\Debug\net9.0\DictionaryTaskOne.dll
+C:\Users\EDKresnov21\RiderProjects\DictionaryTaskOne\DictionaryTaskOne\bin\Debug\net9.0\DictionaryTaskOne.pdb
+C:\Users\EDKresnov21\RiderProjects\DictionaryTaskOne\DictionaryTaskOne\obj\Debug\net9.0\DictionaryTaskOne.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\EDKresnov21\RiderProjects\DictionaryTaskOne\DictionaryTaskOne\obj\Debug\net9.0\DictionaryTaskOne.AssemblyInfoInputs.cache
+C:\Users\EDKresnov21\RiderProjects\DictionaryTaskOne\DictionaryTaskOne\obj\Debug\net9.0\DictionaryTaskOne.AssemblyInfo.cs
+C:\Users\EDKresnov21\RiderProjects\DictionaryTaskOne\DictionaryTaskOne\obj\Debug\net9.0\DictionaryTaskOne.csproj.CoreCompileInputs.cache
+C:\Users\EDKresnov21\RiderProjects\DictionaryTaskOne\DictionaryTaskOne\obj\Debug\net9.0\DictionaryTaskOne.dll
+C:\Users\EDKresnov21\RiderProjects\DictionaryTaskOne\DictionaryTaskOne\obj\Debug\net9.0\refint\DictionaryTaskOne.dll
+C:\Users\EDKresnov21\RiderProjects\DictionaryTaskOne\DictionaryTaskOne\obj\Debug\net9.0\DictionaryTaskOne.pdb
+C:\Users\EDKresnov21\RiderProjects\DictionaryTaskOne\DictionaryTaskOne\obj\Debug\net9.0\DictionaryTaskOne.genruntimeconfig.cache
+C:\Users\EDKresnov21\RiderProjects\DictionaryTaskOne\DictionaryTaskOne\obj\Debug\net9.0\ref\DictionaryTaskOne.dll

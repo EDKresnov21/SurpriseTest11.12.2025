@@ -1,0 +1,23 @@
+{
+  "runtimeTarget": {
+    "name": ".NETCoreApp,Version=v9.0",
+    "signature": ""
+  },
+  "compilationOptions": {},
+  "targets": {
+    ".NETCoreApp,Version=v9.0": {
+      "ReflectionTask1/1.0.0": {
+        "runtime": {
+          "ReflectionTask1.dll": {}
+        }
+      }
+    }
+  },
+  "libraries": {
+    "ReflectionTask1/1.0.0": {
+      "type": "project",
+      "serviceable": false,
+      "sha512": ""
+    }
+  }
+}

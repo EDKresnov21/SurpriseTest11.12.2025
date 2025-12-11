@@ -1,0 +1,14 @@
+C:\Users\EDKresnov21\RiderProjects\ReflectionTask1\ReflectionTask1\bin\Debug\net9.0\ReflectionTask1.exe
+C:\Users\EDKresnov21\RiderProjects\ReflectionTask1\ReflectionTask1\bin\Debug\net9.0\ReflectionTask1.deps.json
+C:\Users\EDKresnov21\RiderProjects\ReflectionTask1\ReflectionTask1\bin\Debug\net9.0\ReflectionTask1.runtimeconfig.json
+C:\Users\EDKresnov21\RiderProjects\ReflectionTask1\ReflectionTask1\bin\Debug\net9.0\ReflectionTask1.dll
+C:\Users\EDKresnov21\RiderProjects\ReflectionTask1\ReflectionTask1\bin\Debug\net9.0\ReflectionTask1.pdb
+C:\Users\EDKresnov21\RiderProjects\ReflectionTask1\ReflectionTask1\obj\Debug\net9.0\ReflectionTask1.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\EDKresnov21\RiderProjects\ReflectionTask1\ReflectionTask1\obj\Debug\net9.0\ReflectionTask1.AssemblyInfoInputs.cache
+C:\Users\EDKresnov21\RiderProjects\ReflectionTask1\ReflectionTask1\obj\Debug\net9.0\ReflectionTask1.AssemblyInfo.cs
+C:\Users\EDKresnov21\RiderProjects\ReflectionTask1\ReflectionTask1\obj\Debug\net9.0\ReflectionTask1.csproj.CoreCompileInputs.cache
+C:\Users\EDKresnov21\RiderProjects\ReflectionTask1\ReflectionTask1\obj\Debug\net9.0\ReflectionTask1.dll
+C:\Users\EDKresnov21\RiderProjects\ReflectionTask1\ReflectionTask1\obj\Debug\net9.0\refint\ReflectionTask1.dll
+C:\Users\EDKresnov21\RiderProjects\ReflectionTask1\ReflectionTask1\obj\Debug\net9.0\ReflectionTask1.pdb
+C:\Users\EDKresnov21\RiderProjects\ReflectionTask1\ReflectionTask1\obj\Debug\net9.0\ReflectionTask1.genruntimeconfig.cache
+C:\Users\EDKresnov21\RiderProjects\ReflectionTask1\ReflectionTask1\obj\Debug\net9.0\ref\ReflectionTask1.dll
